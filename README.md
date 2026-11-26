@@ -1,11 +1,12 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070b16,100:0cf7e9&text=Walter%20Mpho%20Heisi&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Senior%20.NET%20%26%20API%20Engineer&descAlignY=58&descSize=18)
 <div align="center">
 
-<img src="https://mphozazo.github.io/Walter-Heisi-Profile/walter-heisi.jpg" width="150" alt="Walter Mpho Heisi" />
+<img src="./banner.svg" alt="Walter Mpho Heisi, Senior .NET and API Engineer" width="100%" />
 
-# Walter Mpho Heisi
+<br/><br/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=0CF7E9&center=true&vCenter=true&width=760&lines=I+build+backend+systems+that+stay+up;Senior+.NET+%26+API+Engineer+%7C+Technical+Lead;Legacy+to+cloud-native+since+1999)](https://git.io/typing-svg)
+<img src="https://mphozazo.github.io/Walter-Heisi-Profile/walter-heisi.jpg" width="130" alt="Walter Mpho Heisi" />
+
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0CF7E9?style=for-the-badge&logo=githubpages&logoColor=black)](https://mphozazo.github.io/Walter-Heisi-Profile/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/walter-heisi-3987b98/)
